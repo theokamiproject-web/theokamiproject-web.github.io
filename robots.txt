@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://theokamiproject-web.github.io/sitemap.xml
