@@ -222,3 +222,5 @@ ul.tags li{font-size:13.5px;background:var(--card);border:1px solid var(--line);
 .media .src{display:block;font-size:13px;color:var(--mute)}
 .media .tg{display:inline-block;margin-left:8px;font-size:12px;color:var(--ink-2);border:1px solid var(--line);border-radius:99px;padding:0 8px;vertical-align:1px}
 @media (max-width:760px){.media li{grid-template-columns:1fr;gap:2px}}
+
+.stage-ph{margin:0 0 20px}.stage-ph img{width:100%;max-width:720px;height:auto;border-radius:6px;display:block}
