@@ -224,3 +224,4 @@ ul.tags li{font-size:13.5px;background:var(--card);border:1px solid var(--line);
 @media (max-width:760px){.media li{grid-template-columns:1fr;gap:2px}}
 
 .stage-ph{margin:0 0 20px}.stage-ph img{width:100%;max-width:720px;height:auto;border-radius:6px;display:block}
+.more{margin-top:4px}.more summary{cursor:pointer;padding:14px 0;color:var(--red);font-weight:600;list-style:none}.more summary::-webkit-details-marker{display:none}.more summary::after{content:" ＋"}.more[open] summary::after{content:" －"}
