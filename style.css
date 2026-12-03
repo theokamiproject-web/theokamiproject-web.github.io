@@ -95,7 +95,9 @@ dl.tbl ul{margin:0;padding-left:1.2em}
 .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .skills div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px 20px}
 .skills b{display:block;font-family:var(--serif);font-size:17px;margin-bottom:4px}
-.skills span{font-size:14.5px;color:var(--ink-2)}
+.skills span{display:block;font-size:14.5px;color:var(--ink-2)}
+.skills small{display:block;margin-top:10px;padding-top:8px;border-top:1px dashed var(--line);font-size:13px;color:var(--ink-2)}
+.skills-lead{margin-bottom:20px}
 @media (max-width:560px){.skills{grid-template-columns:1fr}}
 
 /* service */
