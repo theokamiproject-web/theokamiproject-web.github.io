@@ -258,3 +258,5 @@ ul.tags li{font-size:13.5px;background:var(--card);border:1px solid var(--line);
 .strip figure{flex:0 0 62%;scroll-snap-align:start}
 .cards{grid-template-columns:1fr}
 }
+.latest-s{background:var(--card);border-top:1px solid var(--line)}
+.latest-h{font-size:15px;letter-spacing:.08em;color:var(--ink-2);margin:26px 0 12px}
