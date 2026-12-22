@@ -103,7 +103,7 @@ top=f'''<div class="hero">
 </div></div></section>
 
 <section class="strip-s"><div class="wrap"><h2><span class="en">SCENES</span>こんな時間をつくっています</h2></div>
-<div class="strip"><figure><img src="img/t-kids-s.webp" alt="小学校で読み聞かせ" loading="lazy"><figcaption>小学校で読み聞かせ</figcaption></figure><figure><img src="img/a02-s.webp" alt="親子で演じる絵本タイム" loading="lazy"><figcaption>親子で演じる絵本タイム</figcaption></figure><figure><img src="img/t-ws-s.webp" alt="声とからだのワークショップ" loading="lazy"><figcaption>声とからだのワークショップ</figcaption></figure><figure><img src="img/t-ehon-s.webp" alt="絵本の読み聞かせ" loading="lazy"><figcaption>絵本の読み聞かせ</figcaption></figure><figure><img src="img/w094-s.webp" alt="朗読劇『齋藤憲三』の上演" loading="lazy"><figcaption>朗読劇『齋藤憲三』</figcaption></figure><figure><img src="img/w098-s.webp" alt="三人芝居『宵待ちの客』" loading="lazy"><figcaption>三人芝居『宵待ちの客』</figcaption></figure></div></section>
+<div class="strip"><figure><img src="img/t-kids-s.webp" alt="幼稚園で読み聞かせ" loading="lazy"><figcaption>幼稚園で読み聞かせ</figcaption></figure><figure><img src="img/a02-s.webp" alt="親子で演じる絵本タイム" loading="lazy"><figcaption>親子で演じる絵本タイム</figcaption></figure><figure><img src="img/t-ws-s.webp" alt="声とからだのワークショップ" loading="lazy"><figcaption>声とからだのワークショップ</figcaption></figure><figure><img src="img/t-ehon-s.webp" alt="絵本の読み聞かせ" loading="lazy"><figcaption>絵本の読み聞かせ</figcaption></figure><figure><img src="img/w094-s.webp" alt="朗読劇『齋藤憲三』の上演" loading="lazy"><figcaption>朗読劇『齋藤憲三』</figcaption></figure><figure><img src="img/w098-s.webp" alt="三人芝居『宵待ちの客』" loading="lazy"><figcaption>三人芝居『宵待ちの客』</figcaption></figure></div></section>
 
 <section><div class="wrap">
 <h2><span class="en">SERVICE</span>こんなことができます</h2>
